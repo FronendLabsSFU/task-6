@@ -78,6 +78,12 @@
   background: var(--surface);
 }
 
+/* Бейдж с position: absolute ищет ближайшего позиционированного предка.
+   Без relative им была страница, поэтому цифра уезжала из угла карточки. */
+.debug-card {
+  position: relative;
+}
+
 .debug-card__badge {
   position: absolute;
   top: 18px;
@@ -131,14 +137,19 @@
   position: absolute;
   right: -44px;
   bottom: -54px;
-  z-index: 3;
+  /* Было 3: круг рисовался поверх текста. 0 оставляет его декоративным слоем сзади. */
+  z-index: 0;
   width: 210px;
   height: 210px;
   border-radius: 50%;
   background: var(--lime);
+  opacity: 0.5;
 }
 
 .layer-card__content {
+  /* Позиционированный слой с большим z-index, чем у круга: текст остаётся читаемым. */
+  position: relative;
+  z-index: 1;
   color: #ffffff;
 }
 
@@ -154,6 +165,7 @@
   display: inline-flex;
   align-items: center;
   gap: 12px;
+  /* Этот color наследует стрелка: в SVG stroke="currentColor", отдельный цвет path не задаём. */
   color: var(--accent);
   font-weight: 800;
   text-decoration: none;
@@ -175,6 +187,8 @@
 
 .sticky-demo__note {
   position: sticky;
+  /* Одного sticky мало: без порога top браузер не к чему «прилипать», и заметка уезжает со страницей. */
+  top: 24px;
 }
 
 .sticky-note {

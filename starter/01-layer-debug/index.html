@@ -45,7 +45,8 @@
           <a class="icon-link icon-card__link" href="#sticky-demo">
             <span class="icon-link__text">Перейти к sticky-примеру</span>
             <svg class="icon icon-link__icon" aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M5 12H19M14 7L19 12L14 17" fill="none" stroke="#20243a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- currentColor берёт цвет ссылки (.icon-link { color }), а не фиксированный #20243a -->
+              <path d="M5 12H19M14 7L19 12L14 17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </a>
         </article>
