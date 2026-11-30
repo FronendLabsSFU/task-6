@@ -1,0 +1,179 @@
+/*
+ * Задание 6.
+ * В этом файле добавьте только позиционирование, слои, состояния и движение.
+ * Базовая типографика и layout уже находятся в base.css.
+ */
+
+/* 1. Sticky header */
+.page__header {
+  /* TODO: position, top, z-index */
+}
+
+/* 2. Первый экран и containing blocks */
+.motion-hero {
+  /* TODO: containing block и обрезка декораций */
+}
+
+.motion-hero__content {
+  /* TODO: поднимите содержимое выше декоративного слоя */
+}
+
+.orbit-stage {
+  /* TODO: containing block для колец, точек и event-chip */
+}
+
+.orbit-ring {
+  /* TODO: наложите кольца друг на друга */
+}
+
+.orbit-ring--outer {
+  /* TODO: положение внешнего кольца */
+}
+
+.orbit-ring--middle {
+  /* TODO: положение среднего кольца */
+}
+
+.orbit-ring--inner {
+  /* TODO: положение внутреннего кольца */
+}
+
+.orbit-core {
+  /* TODO: поместите центр в середину орбит */
+}
+
+.orbit-dot {
+  /* TODO: точки находятся поверх колец */
+}
+
+.orbit-dot--lime {
+  /* TODO: положение */
+}
+
+.orbit-dot--violet {
+  /* TODO: положение */
+}
+
+.orbit-dot--small {
+  /* TODO: положение */
+}
+
+.event-chip {
+  /* TODO: общий тип позиционирования */
+}
+
+.event-chip--date {
+  /* TODO: положение первого бейджа */
+}
+
+.event-chip--places {
+  /* TODO: положение самостоятельного бейджа */
+}
+
+/* 3. Карточки и sticky-навигация */
+.session-card {
+  /* TODO: containing block для session-card__badge */
+}
+
+.session-card__badge {
+  /* TODO: разместите поверх обложки */
+}
+
+.track-nav {
+  /* TODO: sticky и top */
+}
+
+/* 4. Состояния */
+.navigation__link {
+  /* TODO: transition конкретных свойств */
+}
+
+.navigation__link:hover {
+  /* TODO */
+}
+
+.navigation__link:focus-visible {
+  /* TODO: заметный фокус */
+}
+
+.button {
+  /* TODO: transition конкретных свойств */
+}
+
+.button:hover {
+  /* TODO: небольшое движение */
+}
+
+.button:focus-visible {
+  /* TODO: заметный фокус */
+}
+
+.session-card {
+  /* TODO: transition карточки */
+}
+
+.session-card:hover {
+  /* TODO: небольшое поднятие */
+}
+
+.session-card:focus-within {
+  /* TODO: состояние при фокусе ссылки внутри */
+}
+
+.icon-link {
+  /* TODO: transition цвета */
+}
+
+.icon-link:hover {
+  /* TODO */
+}
+
+.icon-link:focus-visible {
+  /* TODO */
+}
+
+.track-nav__link {
+  /* TODO: transition */
+}
+
+.track-nav__link:hover {
+  /* TODO */
+}
+
+.track-nav__link:focus-visible {
+  /* TODO */
+}
+
+.social-link {
+  /* TODO: transition */
+}
+
+.social-link:hover {
+  /* TODO */
+}
+
+.social-link:focus-visible {
+  /* TODO */
+}
+
+/* 5. Декоративное движение */
+@keyframes orbit-float {
+  /* TODO */
+}
+
+@keyframes chip-pulse {
+  /* TODO */
+}
+
+.orbit-dot--lime {
+  /* TODO: animation */
+}
+
+.event-chip--places {
+  /* TODO: animation */
+}
+
+/* 6. Уменьшение движения */
+@media (prefers-reduced-motion: reduce) {
+  /* TODO: отключите или упростите animation и transition */
+}

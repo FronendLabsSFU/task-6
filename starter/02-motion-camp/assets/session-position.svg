@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Position</title>
+  <desc id="desc">Абстрактная иллюстрация для карточки занятия</desc>
+  <defs>
+    <linearGradient id="bg" x1="80" y1="40" x2="1120" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#211a46"/>
+      <stop offset="1" stop-color="#5b34df"/>
+    </linearGradient>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="760" rx="48" fill="url(#bg)"/>
+  <circle cx="935" cy="146" r="154" fill="#d8ff5a" opacity=".28" filter="url(#blur)"/>
+  <circle cx="1000" cy="124" r="82" fill="none" stroke="#d8ff5a" stroke-width="4" opacity=".8"/>
+  <circle cx="1000" cy="124" r="32" fill="#d8ff5a"/>
+  <path d="M80 562C248 438 386 682 572 528C726 400 846 450 1120 294" fill="none" stroke="white" stroke-opacity=".42" stroke-width="4" stroke-dasharray="10 18"/>
+  <rect x="84" y="84" width="194" height="48" rx="24" fill="white" fill-opacity=".14" stroke="white" stroke-opacity=".24"/>
+  <text x="112" y="116" fill="white" font-family="Arial, sans-serif" font-size="20" font-weight="700">MOTION CAMP</text>
+  <text x="84" y="592" fill="white" font-family="Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-3">Position</text>
+  <text x="88" y="640" fill="white" fill-opacity=".72" font-family="Arial, sans-serif" font-size="24">Containing block, sticky и слои</text>
+  <g transform="translate(842 484)">
+    <rect width="244" height="118" rx="28" fill="white" fill-opacity=".12" stroke="white" stroke-opacity=".24"/>
+    <path d="M46 78L92 36L132 70L194 24" fill="none" stroke="#d8ff5a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="46" cy="78" r="10" fill="white"/>
+    <circle cx="92" cy="36" r="10" fill="white"/>
+    <circle cx="132" cy="70" r="10" fill="white"/>
+    <circle cx="194" cy="24" r="10" fill="white"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Справка — Position и Motion</title>
+    <link rel="stylesheet" href="./css/examples.css">
+  </head>
+  <body class="reference-page">
+    <main class="reference-page__main">
+      <header class="reference-heading reference-page__heading">
+        <span class="reference-heading__eyebrow">Задание 6</span>
+        <h1 class="reference-heading__title">Position и Motion</h1>
+      </header>
+      <section class="example-grid" aria-label="Примеры">
+        <article class="example-card example-card--position">
+          <span class="example-badge example-card__badge">absolute</span>
+          <h2 class="example-card__title">Containing block</h2>
+          <p class="example-card__text">Бейдж привязан к карточке через position: relative.</p>
+        </article>
+        <article class="example-card">
+          <h2 class="example-card__title">currentColor</h2>
+          <a class="example-link example-card__link" href="#">
+            <span class="example-link__text">Цветная ссылка</span>
+            <svg class="example-icon example-link__icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M5 12H19M14 7L19 12L14 17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </article>
+        <article class="example-card example-card--motion">
+          <span class="example-dot example-card__dot" aria-hidden="true"></span>
+          <h2 class="example-card__title">Transform</h2>
+          <p class="example-card__text">Наведите курсор на карточку.</p>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Motion Camp 2026 — конференция об осмысленном движении в интерфейсах.">
+    <title>Motion Camp 2026</title>
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/effects.css">
+  </head>
+  <body class="page">
+    <header class="site-header page__header">
+      <div class="layout-container site-header__inner">
+        <a class="brand site-header__brand" href="#top">
+          <span class="brand__mark" aria-hidden="true">M</span>
+          <span class="brand__text">Motion Camp</span>
+        </a>
+
+        <nav class="navigation site-header__navigation" aria-label="Основная навигация">
+          <ul class="navigation__list">
+            <li class="navigation__item"><a class="navigation__link" href="#program">Программа</a></li>
+            <li class="navigation__item"><a class="navigation__link" href="#principles">Принципы</a></li>
+            <li class="navigation__item"><a class="navigation__link" href="#registration">Регистрация</a></li>
+          </ul>
+        </nav>
+
+        <a class="button button--dark site-header__action" href="#registration">
+          <span class="button__text">Забронировать место</span>
+          <svg class="icon button__icon" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M5 12H19M14 7L19 12L14 17" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </header>
+
+    <main class="page__main" id="top">
+      <section class="layout-container motion-hero page__hero" aria-labelledby="hero-title">
+        <div class="motion-hero__content">
+          <span class="eyebrow motion-hero__eyebrow">Красноярск · 26 сентября 2026</span>
+          <h1 class="motion-hero__title" id="hero-title">Движение должно объяснять интерфейс</h1>
+          <p class="motion-hero__description">
+            Однодневная конференция о позиционировании, слоях, SVG и анимации,
+            которая помогает пользователю, а не отвлекает его.
+          </p>
+
+          <ul class="meta-list motion-hero__meta" aria-label="Информация о мероприятии">
+            <li class="meta-list__item">3 практических трека</li>
+            <li class="meta-list__item">6 часов практики</li>
+            <li class="meta-list__item">Без JavaScript</li>
+          </ul>
+
+          <div class="action-group motion-hero__actions">
+            <a class="button button--accent motion-hero__action" href="#program">
+              <span class="button__text">Смотреть программу</span>
+              <svg class="icon button__icon" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12H19M14 7L19 12L14 17" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="button button--ghost motion-hero__action" href="#principles">Как мы работаем</a>
+          </div>
+        </div>
+
+        <div class="orbit-stage motion-hero__visual">
+          <span class="orbit-ring orbit-ring--outer" aria-hidden="true"></span>
+          <span class="orbit-ring orbit-ring--middle" aria-hidden="true"></span>
+          <span class="orbit-ring orbit-ring--inner" aria-hidden="true"></span>
+          <span class="orbit-core" aria-hidden="true">M</span>
+          <span class="orbit-dot orbit-dot--lime" aria-hidden="true"></span>
+          <span class="orbit-dot orbit-dot--violet" aria-hidden="true"></span>
+          <span class="orbit-dot orbit-dot--small" aria-hidden="true"></span>
+
+          <span class="event-chip event-chip--date">
+            <span class="event-chip__label">Дата</span>
+            <span class="event-chip__value">26.09</span>
+          </span>
+
+          <!-- САМОСТОЯТЕЛЬНАЯ ЧАСТЬ: добавьте event-chip--places -->
+        </div>
+      </section>
+
+      <div class="layout-container content-layout page__content" id="program">
+        <section class="session-section content-layout__main" aria-labelledby="program-title">
+          <header class="section-heading session-section__heading">
+            <span class="section-heading__eyebrow">Три последовательных трека</span>
+            <h2 class="section-heading__title" id="program-title">Программа дня</h2>
+            <p class="section-heading__text">
+              Сначала разбираемся с координатами и слоями, затем управляем SVG и
+              только после этого добавляем движение.
+            </p>
+          </header>
+
+          <div class="session-grid session-section__grid">
+            <article class="session-card session-card--featured" id="position-track">
+              <div class="session-cover session-cover--wide session-card__cover">
+                <img class="session-cover__image" src="./assets/session-position.svg" alt="Абстрактная схема слоёв и координат">
+                <span class="badge badge--lime session-card__badge">Старт · 10:00</span>
+              </div>
+              <div class="session-card__body">
+                <span class="session-card__number">01</span>
+                <h3 class="session-card__title">Position без магии</h3>
+                <p class="session-card__text">
+                  Normal flow, containing block, absolute, sticky и причины,
+                  по которым `z-index` иногда не даёт ожидаемого результата.
+                </p>
+                <a class="icon-link session-card__action" href="#registration">
+                  <span class="icon-link__text">Выбрать трек</span>
+                  <svg class="icon icon-link__icon" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M5 12H19M14 7L19 12L14 17" fill="none" stroke="#20243a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="session-card" id="svg-track">
+              <div class="session-cover session-card__cover">
+                <img class="session-cover__image" src="./assets/session-svg.svg" alt="Абстрактная иллюстрация SVG-иконок и цветовых состояний">
+                <span class="badge badge--mint session-card__badge">Практика · 12:30</span>
+              </div>
+              <div class="session-card__body">
+                <span class="session-card__number">02</span>
+                <h3 class="session-card__title">SVG как часть компонента</h3>
+                <p class="session-card__text">
+                  Inline SVG, `currentColor`, размеры, состояния и различие между
+                  содержательной иллюстрацией и декоративной иконкой.
+                </p>
+                <a class="icon-link session-card__action" href="#registration">
+                  <span class="icon-link__text">Выбрать трек</span>
+                  <svg class="icon icon-link__icon" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M5 12H19M14 7L19 12L14 17" fill="none" stroke="#20243a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="session-card" id="motion-track">
+              <div class="session-cover session-card__cover">
+                <img class="session-cover__image" src="./assets/session-motion.svg" alt="Абстрактная траектория движения интерфейсного элемента">
+                <span class="badge badge--rose session-card__badge">Лаборатория · 15:00</span>
+              </div>
+              <div class="session-card__body">
+                <span class="session-card__number">03</span>
+                <h3 class="session-card__title">Движение с причиной</h3>
+                <p class="session-card__text">
+                  Переходы между состояниями, `transform`, небольшие keyframes и
+                  обязательная поддержка `prefers-reduced-motion`.
+                </p>
+                <a class="icon-link session-card__action" href="#registration">
+                  <span class="icon-link__text">Выбрать трек</span>
+                  <svg class="icon icon-link__icon" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M5 12H19M14 7L19 12L14 17" fill="none" stroke="#20243a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <aside class="track-nav content-layout__aside" aria-labelledby="track-nav-title">
+          <span class="track-nav__eyebrow">Навигация по программе</span>
+          <h2 class="track-nav__title" id="track-nav-title">Треки</h2>
+          <nav class="track-nav__navigation" aria-label="Треки программы">
+            <ul class="track-nav__list">
+              <li class="track-nav__item"><a class="track-nav__link" href="#position-track"><span class="track-nav__number">01</span><span class="track-nav__text">Position</span></a></li>
+              <li class="track-nav__item"><a class="track-nav__link" href="#svg-track"><span class="track-nav__number">02</span><span class="track-nav__text">SVG</span></a></li>
+              <li class="track-nav__item"><a class="track-nav__link" href="#motion-track"><span class="track-nav__number">03</span><span class="track-nav__text">Motion</span></a></li>
+            </ul>
+          </nav>
+          <p class="track-nav__note">Навигация должна оставаться видимой, пока пользователь просматривает карточки.</p>
+        </aside>
+      </div>
+
+      <section class="layout-container principle-section page__principles" id="principles" aria-labelledby="principles-title">
+        <header class="section-heading principle-section__heading">
+          <span class="section-heading__eyebrow">Не декоративный фейерверк</span>
+          <h2 class="section-heading__title" id="principles-title">Три правила движения</h2>
+        </header>
+
+        <div class="principle-grid principle-section__grid">
+          <article class="principle-card">
+            <span class="principle-card__number">01</span>
+            <h3 class="principle-card__title">Объясняет изменение</h3>
+            <p class="principle-card__text">Пользователь понимает, откуда появился элемент и куда он переместился.</p>
+          </article>
+          <article class="principle-card">
+            <span class="principle-card__number">02</span>
+            <h3 class="principle-card__title">Не мешает действию</h3>
+            <p class="principle-card__text">Интерактивное состояние быстро отвечает и не задерживает следующий шаг.</p>
+          </article>
+          <article class="principle-card">
+            <span class="principle-card__number">03</span>
+            <h3 class="principle-card__title">Уважает настройки</h3>
+            <p class="principle-card__text">Необязательное движение можно отключить через системное предпочтение.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="layout-container registration page__registration" id="registration" aria-labelledby="registration-title">
+        <div class="registration__content">
+          <span class="registration__eyebrow">120 мест · участие бесплатно</span>
+          <h2 class="registration__title" id="registration-title">Соберите движение по слоям</h2>
+          <p class="registration__text">
+            На практике вы защитите решения и измените один элемент страницы без
+            полной переработки CSS.
+          </p>
+        </div>
+        <a class="button button--lime registration__action" href="mailto:motion@example.edu?subject=Motion%20Camp%202026">
+          <span class="button__text">Подать заявку</span>
+          <svg class="icon button__icon" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M5 12H19M14 7L19 12L14 17" fill="none" stroke="#20243a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer page__footer">
+      <div class="layout-container site-footer__inner">
+        <a class="brand brand--light site-footer__brand" href="#top">
+          <span class="brand__mark" aria-hidden="true">M</span>
+          <span class="brand__text">Motion Camp 2026</span>
+        </a>
+        <div class="social-list site-footer__socials" aria-label="Контакты">
+          <a class="social-link social-list__item" href="mailto:motion@example.edu">
+            <svg class="icon social-link__icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M4 6H20V18H4V6ZM4 7L12 13L20 7" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="social-link__text">Email</span>
+          </a>
+          <a class="social-link social-list__item" href="#program">
+            <svg class="icon social-link__icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M12 5V19M7 14L12 19L17 14" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="social-link__text">К программе</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

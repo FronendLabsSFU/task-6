@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layer Debug</title>
+    <link rel="stylesheet" href="./css/styles.css">
+  </head>
+  <body class="debug-page">
+    <header class="debug-header debug-page__header">
+      <div class="layout-container debug-header__inner">
+        <p class="debug-header__eyebrow">Задание 6 · разминка</p>
+        <h1 class="debug-header__title">Layer Debug</h1>
+        <p class="debug-header__text">
+          Исправьте четыре локальных дефекта. Не переписывайте страницу с нуля.
+        </p>
+      </div>
+    </header>
+
+    <main class="layout-container debug-page__main">
+      <section class="debug-grid" aria-label="Задачи на позиционирование">
+        <article class="debug-card">
+          <span class="debug-badge debug-card__badge">1</span>
+          <p class="debug-card__label">Containing block</p>
+          <h2 class="debug-card__title">Бейдж убежал</h2>
+          <p class="debug-card__text">
+            Число должно находиться в правом верхнем углу этой карточки.
+          </p>
+        </article>
+
+        <article class="layer-card">
+          <span class="layer-card__decoration" aria-hidden="true"></span>
+          <div class="layer-card__content">
+            <p class="layer-card__label">z-index</p>
+            <h2 class="layer-card__title">Текст должен читаться</h2>
+            <p class="layer-card__text">
+              Декоративный круг остаётся сзади, а содержимое — сверху.
+            </p>
+          </div>
+        </article>
+
+        <article class="icon-card">
+          <p class="icon-card__label">currentColor</p>
+          <h2 class="icon-card__title">Иконка наследует цвет</h2>
+          <a class="icon-link icon-card__link" href="#sticky-demo">
+            <span class="icon-link__text">Перейти к sticky-примеру</span>
+            <svg class="icon icon-link__icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M5 12H19M14 7L19 12L14 17" fill="none" stroke="#20243a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </article>
+      </section>
+
+      <section class="sticky-demo debug-page__sticky" id="sticky-demo">
+        <aside class="sticky-note sticky-demo__note">
+          <p class="sticky-note__label">position: sticky</p>
+          <h2 class="sticky-note__title">Я должна оставаться рядом</h2>
+          <p class="sticky-note__text">
+            Прокрутите страницу. Для sticky-позиционирования не хватает одного
+            обязательного порога.
+          </p>
+        </aside>
+
+        <div class="sticky-demo__content">
+          <article class="content-card">
+            <span class="content-card__number">01</span>
+            <h3 class="content-card__title">Нормальный поток</h3>
+            <p class="content-card__text">Сначала элемент располагается как обычный блок.</p>
+          </article>
+          <article class="content-card">
+            <span class="content-card__number">02</span>
+            <h3 class="content-card__title">Достижение порога</h3>
+            <p class="content-card__text">После прокрутки sticky-элемент достигает значения top.</p>
+          </article>
+          <article class="content-card">
+            <span class="content-card__number">03</span>
+            <h3 class="content-card__title">Ограничение контейнером</h3>
+            <p class="content-card__text">Элемент не выходит за границы своего содержащего блока.</p>
+          </article>
+          <article class="content-card">
+            <span class="content-card__number">04</span>
+            <h3 class="content-card__title">Проверка</h3>
+            <p class="content-card__text">Заметка должна быть видна рядом с этими карточками.</p>
+          </article>
+          <article class="content-card">
+            <span class="content-card__number">05</span>
+            <h3 class="content-card__title">Финал</h3>
+            <p class="content-card__text">В конце секции sticky-элемент продолжит обычную прокрутку.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

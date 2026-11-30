@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+:root { font-family: Inter, system-ui, sans-serif; --accent:#6847f5; --lime:#d8ff63; --text:#242432; --muted:#70717c; }
+.reference-page { margin:0; min-height:100vh; color:var(--text); background:#f2f0eb; }
+.reference-page__main { width:min(1000px, calc(100% - 40px)); margin:0 auto; padding:64px 0; }
+.reference-heading__eyebrow { color:var(--accent); font-size:12px; font-weight:850; letter-spacing:.08em; text-transform:uppercase; }
+.reference-heading__title { margin:8px 0 0; font-size:56px; letter-spacing:-.055em; }
+.example-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; margin-top:32px; }
+.example-card { min-height:250px; padding:28px; border:1px solid #d8d2c8; border-radius:24px; background:#fff; }
+.example-card--position { position:relative; }
+.example-card--motion { position:relative; overflow:hidden; transition:transform 180ms ease, box-shadow 180ms ease; }
+.example-card--motion:hover { transform:translateY(-5px); box-shadow:0 20px 44px rgba(35,31,68,.15); }
+.example-card__badge { position:absolute; top:18px; right:18px; }
+.example-badge { padding:6px 10px; border-radius:999px; background:var(--lime); font-size:11px; font-weight:850; text-transform:uppercase; }
+.example-card__title { margin:84px 0 0; font-size:28px; letter-spacing:-.035em; }
+.example-card__text { margin:12px 0 0; color:var(--muted); }
+.example-card__link { margin-top:72px; }
+.example-link { display:inline-flex; align-items:center; gap:10px; color:var(--accent); font-weight:800; text-decoration:none; }
+.example-icon { width:24px; height:24px; }
+.example-card__dot { position:absolute; right:24px; bottom:24px; }
+.example-dot { width:52px; height:52px; border-radius:50%; background:var(--accent); }
